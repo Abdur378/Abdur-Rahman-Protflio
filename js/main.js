@@ -11,6 +11,46 @@
   /* ----------------------------- DATA ----------------------------- */
   var PROJECTS = [
     {
+      id: 'modern-royal-duplex',
+      img: 'img/modern-royal-duplex/cover.webp',
+      title: 'MODERN ROYAL DUPLEX',
+      cat: 'arch',
+      cats: ['arch', 'cad'],
+      catLabel: 'Architectural Design',
+      type: 'Duplex — two-storey residence',
+      location: 'Gazipur, Dhaka, Bangladesh',
+      tools: ['AutoCAD', 'SketchUp', 'V-Ray', 'Photoshop'],
+      desc: 'A two-storey duplex residence in Gazipur, Dhaka, drawn as a mirrored pair of living units either side of a central entrance. The facade keeps a formal, symmetrical composition — a pedimented porch carried on fluted columns, deep verandah eaves, turned-baluster railings and a restrained white-and-violet palette with terracotta hoods over the openings.',
+      study: {
+        hero: 'img/modern-royal-duplex/render-front-day.webp',
+        plans: [
+          {
+            img: 'img/modern-royal-duplex/plan-ground.webp',
+            caption: 'Ground floor plan — mirrored units of four bedrooms around a central stair and porch'
+          },
+          {
+            img: 'img/modern-royal-duplex/plan-first.webp',
+            caption: 'First floor plan — two master bedrooms with balconies, living, dining, kitchen and library'
+          }
+        ],
+        model: {
+          img: 'img/modern-royal-duplex/model-3d.webp',
+          caption: 'SketchUp massing model with material and colour study, before final rendering'
+        },
+        gallery: [
+          { img: 'img/modern-royal-duplex/render-front-day.webp', label: 'Front exterior — final render (day)' },
+          { img: 'img/modern-royal-duplex/render-front-night.webp', label: 'Front exterior — final render (night)' }
+        ],
+        facts: [
+          ['Project Name', 'MODERN ROYAL DUPLEX'],
+          ['Location', 'Gazipur, Dhaka, Bangladesh'],
+          ['Building Type', 'Duplex'],
+          ['Storeys', '2 Storeys'],
+          ['Category', 'Architectural Design']
+        ]
+      }
+    },
+    {
       id: 'royal-residence',
       img: 'img/royal-residence/cover.webp',
       title: 'ROYAL RESIDENCE',
@@ -447,6 +487,7 @@
 
   function openStudy(p) {
     var s = p.study;
+    var plans = s.plans || [s.plan];
     lb.classList.add('study');
     var rows = s.facts.map(function (r) {
       return '<div class="lb-row"><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>';
@@ -470,12 +511,14 @@
       '<div class="cs-grid">' +
         '<div class="cs-main">' +
           '<section class="cs-block">' +
-            '<h4><span>01</span> Floor Plan</h4>' +
-            '<figure class="cs-zoom" data-full="' + s.plan.img + '" data-label="' + s.plan.caption + '" tabindex="0" role="button" aria-label="Enlarge floor plan">' +
-              '<img src="' + s.plan.img + '" alt="' + p.title + ' — architectural floor plan" loading="lazy">' +
-              '<span class="cs-zoom-hint">Click to enlarge</span>' +
-            '</figure>' +
-            '<figcaption class="cs-cap">' + s.plan.caption + '</figcaption>' +
+            '<h4><span>01</span> ' + (plans.length > 1 ? 'Floor Plans' : 'Floor Plan') + '</h4>' +
+            plans.map(function (pl) {
+              return '<figure class="cs-zoom" data-full="' + pl.img + '" data-label="' + pl.caption + '" tabindex="0" role="button" aria-label="Enlarge ' + pl.caption + '">' +
+                '<img src="' + pl.img + '" alt="' + p.title + ' — ' + pl.caption + '" loading="lazy">' +
+                '<span class="cs-zoom-hint">Click to enlarge</span>' +
+              '</figure>' +
+              '<figcaption class="cs-cap">' + pl.caption + '</figcaption>';
+            }).join('') +
           '</section>' +
           '<section class="cs-block">' +
             '<h4><span>02</span> 3D SketchUp Model</h4>' +
