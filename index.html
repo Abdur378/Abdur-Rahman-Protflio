@@ -84,7 +84,7 @@
       <div class="hero-stats">
         <div><b>~2 yrs</b><small>AutoCAD</small></div>
         <div><b>~1.5 yrs</b><small>3D Visualization</small></div>
-        <div><b>13</b><small>Projects Shown</small></div>
+        <div><b>14</b><small>Projects Shown</small></div>
         <div><b>5</b><small>Countries Targeted</small></div>
       </div>
     </div>
@@ -203,7 +203,7 @@
     <div class="sec-head reveal">
       <span class="eyebrow">03 — Selected Work</span>
       <h2>Projects, models and drawings.</h2>
-      <p>Thirteen selected pieces across residential architecture, technical documentation and 3D visualisation. Click any project for the full case study.</p>
+      <p>Fourteen selected pieces across residential architecture, technical documentation and 3D visualisation. Click any project for the full case study — ROYAL RESIDENCE opens as a complete presentation with floor plan, SketchUp model and final render gallery.</p>
     </div>
     <div class="filters reveal" role="tablist" aria-label="Filter projects">
       <button class="filter active" data-filter="all">All work</button>
@@ -322,7 +322,9 @@
   <button class="lb-nav next" id="lb-next" aria-label="Next project">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
   </button>
-  <div class="lb-inner">
+  <div class="lb-shell">
+    <div class="lb-study" id="lb-study"></div>
+    <div class="lb-inner" id="lb-inner">
     <div class="lb-img"><img id="lb-img" alt=""></div>
     <div class="lb-body">
       <span class="cat" id="lb-cat"></span>
@@ -331,6 +333,16 @@
       <p id="lb-desc"></p>
     </div>
   </div>
+  </div>
+</div>
+
+<!-- ================= IMAGE VIEWER ================= -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-close" id="viewer-close" aria-label="Close image">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <img id="viewer-img" alt="">
+  <div class="viewer-cap" id="viewer-cap"></div>
 </div>
 
 <script src="js/main.js"></script>
