@@ -85,6 +85,38 @@
       }
     },
     {
+      id: 'modern-duplex',
+      img: 'img/modern-duplex/cover.webp',
+      title: 'MODERN DUPLEX',
+      cat: 'arch',
+      cats: ['arch', 'cad'],
+      catLabel: 'Architectural Design',
+      type: 'Residential duplex',
+      location: 'Bangla Bazar, Sylhet, Bangladesh',
+      tools: ['AutoCAD', 'SketchUp'],
+      desc: 'A contemporary duplex residence with a blue-and-white facade, glazed balconies, warm timber accents and a textured stone feature wall. The presentation brings together the supplied architectural floor plan, SketchUp model and exterior render.',
+      study: {
+        hero: 'img/modern-duplex/cover.webp',
+        plan: {
+          img: 'img/modern-duplex/floor-plan.webp',
+          caption: 'Architectural floor plan — room layout and dimensions as shown in the supplied drawing'
+        },
+        model: {
+          img: 'img/modern-duplex/model-3d.webp',
+          caption: 'SketchUp 3D model screenshot — design model before final rendering'
+        },
+        gallery: [
+          { img: 'img/modern-duplex/cover.webp', label: 'Front exterior — final render' }
+        ],
+        facts: [
+          ['Project Name', 'MODERN DUPLEX'],
+          ['Location', 'Bangla Bazar, Sylhet, Bangladesh'],
+          ['Building Type', 'Residential duplex'],
+          ['Category', 'Architectural Design']
+        ]
+      }
+    },
+    {
       id: 'villa-twilight',
       img: 'img/villa-twilight.jpg',
       title: 'Neoclassical Luxury Villa',
