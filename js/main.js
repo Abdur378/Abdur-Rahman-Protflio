@@ -11,6 +11,40 @@
   /* ----------------------------- DATA ----------------------------- */
   var PROJECTS = [
     {
+      id: 'royal-residence',
+      img: 'img/royal-residence/cover.webp',
+      title: 'ROYAL RESIDENCE',
+      cat: 'arch',
+      cats: ['arch', 'cad'],
+      catLabel: 'Architectural Design',
+      type: 'Residential — three-storey apartment building',
+      location: 'Daudkandi, Cumilla, Bangladesh',
+      tools: ['AutoCAD', 'SketchUp', 'V-Ray', 'Photoshop'],
+      desc: 'A three-storey residential building in Daudkandi, Cumilla, developed from architectural floor plan to final exterior visualisation. The scheme pairs a vertically banded stone-and-render facade with a full-height glazed stair tower, deep balconies under terracotta hoods and a recessed top floor terrace.',
+      study: {
+        hero: 'img/royal-residence/render-front.webp',
+        plan: {
+          img: 'img/royal-residence/floor-plan.webp',
+          caption: 'Typical floor plan — mirrored twin units with central staircase'
+        },
+        model: {
+          img: 'img/royal-residence/model-3d.webp',
+          caption: 'SketchUp massing model with material study, before final rendering'
+        },
+        gallery: [
+          { img: 'img/royal-residence/render-front.webp', label: 'Front exterior — final render' },
+          { img: 'img/royal-residence/render-back.webp', label: 'Back exterior — final render' }
+        ],
+        facts: [
+          ['Project Name', 'ROYAL RESIDENCE'],
+          ['Location', 'Daudkandi, Cumilla, Bangladesh'],
+          ['Building Type', 'Residential'],
+          ['Floors', '3 Storeys'],
+          ['Category', 'Architectural Design']
+        ]
+      }
+    },
+    {
       id: 'villa-twilight',
       img: 'img/villa-twilight.jpg',
       title: 'Neoclassical Luxury Villa',
@@ -230,7 +264,7 @@
   PROJECTS.forEach(function (p, i) {
     var el = document.createElement('article');
     el.className = 'project reveal';
-    el.dataset.cat = p.cat;
+    el.dataset.cat = p.cats ? p.cats.join(' ') : p.cat;
     el.dataset.index = i;
     el.tabIndex = 0;
     el.setAttribute('role', 'button');
@@ -238,7 +272,10 @@
     el.innerHTML =
       '<div class="thumb">' +
         '<span class="cat">' + p.catLabel + '</span>' +
-        '<img src="' + p.img + '" alt="' + p.title + '" loading="lazy">' +
+        '<picture>' +
+          '<source srcset="' + p.img.replace(/\.webp$/, '.webp') + '" type="image/webp">' +
+          '<img src="' + p.img.replace(/\.webp$/, '.jpg') + '" alt="' + p.title + '" loading="lazy">' +
+        '</picture>' +
         '<span class="zoom">' + arrows + '</span>' +
       '</div>' +
       '<div class="info">' +
@@ -330,7 +367,7 @@
       btn.classList.add('active');
       var f = btn.dataset.filter;
       document.querySelectorAll('.project').forEach(function (card) {
-        var show = f === 'all' || card.dataset.cat === f;
+        var show = f === 'all' || (' ' + card.dataset.cat + ' ').indexOf(' ' + f + ' ') > -1;
         card.classList.toggle('hidden', !show);
         if (show) {
           card.style.animation = 'none';
@@ -354,6 +391,8 @@
   function openLB(i) {
     var p = PROJECTS[i];
     current = i;
+    if (p.study) { openStudy(p); return; }
+    lb.classList.remove('study');
     lbImg.src = p.img;
     lbImg.alt = p.title;
     lbCat.textContent = p.catLabel;
@@ -398,10 +437,103 @@
   lb.addEventListener('click', function (e) { if (e.target === lb) closeLB(); });
   document.addEventListener('keydown', function (e) {
     if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') closeLB();
+    if (e.key === 'Escape') { if (viewer.classList.contains('open')) closeViewer(); else closeLB(); }
     if (e.key === 'ArrowLeft') step(-1);
     if (e.key === 'ArrowRight') step(1);
   });
+
+  /* ----------------------------- CASE STUDY ----------------------------- */
+  var studyEl = document.getElementById('lb-study');
+
+  function openStudy(p) {
+    var s = p.study;
+    lb.classList.add('study');
+    var rows = s.facts.map(function (r) {
+      return '<div class="lb-row"><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>';
+    }).join('');
+    var gal = s.gallery.map(function (g) {
+      return '<figure class="rg-item" data-full="' + g.img + '" data-label="' + g.label + '" tabindex="0" role="button" aria-label="Open ' + g.label + ' full size">' +
+        '<img src="' + g.img + '" alt="' + p.title + ' — ' + g.label + '" loading="lazy">' +
+        '<figcaption>' + g.label + '</figcaption></figure>';
+    }).join('');
+    studyEl.innerHTML =
+      '<div class="cs-hero">' +
+        '<img src="' + s.hero + '" alt="' + p.title + ' — front exterior final render">' +
+        '<div class="cs-hero-txt">' +
+          '<span class="cs-kicker">' + p.catLabel + ' · Case Study</span>' +
+          '<h2>' + p.title + '</h2>' +
+          '<p class="cs-loc">' + p.location + ' · ' + p.type + '</p>' +
+          '<p class="cs-desc">' + p.desc + '</p>' +
+          '<div class="cs-tags">' + p.tools.map(function (t) { return '<span>' + t + '</span>'; }).join('') + '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="cs-grid">' +
+        '<div class="cs-main">' +
+          '<section class="cs-block">' +
+            '<h4><span>01</span> Floor Plan</h4>' +
+            '<figure class="cs-zoom" data-full="' + s.plan.img + '" data-label="' + s.plan.caption + '" tabindex="0" role="button" aria-label="Enlarge floor plan">' +
+              '<img src="' + s.plan.img + '" alt="' + p.title + ' — architectural floor plan" loading="lazy">' +
+              '<span class="cs-zoom-hint">Click to enlarge</span>' +
+            '</figure>' +
+            '<figcaption class="cs-cap">' + s.plan.caption + '</figcaption>' +
+          '</section>' +
+          '<section class="cs-block">' +
+            '<h4><span>02</span> 3D SketchUp Model</h4>' +
+            '<figure class="cs-model" data-full="' + s.model.img + '" data-label="3D SketchUp Model" tabindex="0" role="button" aria-label="Enlarge 3D model">' +
+              '<img src="' + s.model.img + '" alt="' + p.title + ' — 3D SketchUp model" loading="lazy">' +
+              '<span class="cs-badge">3D SketchUp Model</span>' +
+            '</figure>' +
+            '<figcaption class="cs-cap">' + s.model.caption + '</figcaption>' +
+          '</section>' +
+          '<section class="cs-block">' +
+            '<h4><span>03</span> Final Render Gallery</h4>' +
+            '<div class="rg">' + gal + '</div>' +
+          '</section>' +
+        '</div>' +
+        '<aside class="cs-side">' +
+          '<h4>Project Information</h4>' +
+          '<dl class="lb-rows">' + rows + '</dl>' +
+          '<div class="cs-note">Only the details supplied with the project are listed. Areas and structural specifications are not published.</div>' +
+          '<div class="cs-cta"><a href="#contact" class="cs-btn">Discuss a similar project</a></div>' +
+        '</aside>' +
+      '</div>';
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    lb.querySelector('.lb-shell').scrollTop = 0;
+    // reveal blocks on scroll inside the sheet
+    var blocks = lb.querySelectorAll('.cs-block, .cs-side, .cs-hero-txt');
+    blocks.forEach(function (b) { b.classList.add('cs-reveal'); });
+    var csIO = new IntersectionObserver(function (ents) {
+      ents.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); csIO.unobserve(e.target); }
+      });
+    }, { root: lb.querySelector('.lb-shell'), threshold: 0.08 });
+    blocks.forEach(function (b) { csIO.observe(b); });
+  }
+
+  /* ----------------------------- IMAGE VIEWER ----------------------------- */
+  var viewer = document.getElementById('viewer');
+  var viewerImg = document.getElementById('viewer-img');
+  var viewerCap = document.getElementById('viewer-cap');
+  function openViewer(src, label) {
+    viewerImg.src = src;
+    viewerImg.alt = label || '';
+    viewerCap.textContent = label || '';
+    viewer.classList.add('open');
+  }
+  function closeViewer() { viewer.classList.remove('open'); }
+  lb.addEventListener('click', function (e) {
+    var f = e.target.closest('[data-full]');
+    if (f) { e.stopPropagation(); openViewer(f.dataset.full, f.dataset.label); }
+  });
+  lb.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.hasAttribute && e.target.hasAttribute('data-full')) {
+      e.preventDefault();
+      openViewer(e.target.dataset.full, e.target.dataset.label);
+    }
+  });
+  document.getElementById('viewer-close').addEventListener('click', closeViewer);
+  viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target.id === 'viewer-img') closeViewer(); });
 
   /* ----------------------------- MISC ----------------------------- */
   document.getElementById('yr').textContent = new Date().getFullYear();
