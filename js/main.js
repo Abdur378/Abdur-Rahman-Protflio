@@ -167,11 +167,11 @@
       img: 'img/project-02/render-front.png',
       title: 'CLASSICAL PORTICO DUPLEX',
       cat: 'arch',
-      cats: ['arch', 'cad', 'bim', 'viz'],
+      cats: ['arch', 'cad', 'viz'],
       catLabel: 'Architectural Design',
       type: 'Duplex — neoclassical two-storey house',
       location: 'Bangladesh',
-      tools: ['AutoCAD', 'Revit', 'SketchUp', 'V-Ray'],
+      tools: ['AutoCAD', 'SketchUp', 'V-Ray'],
       desc: 'A 28\'-2" × 49\'-3" two-storey residence anchored by a double-height classical portico with fluted Corinthian columns, sculpted pediment, ornate gold-and-black filigree railings, timber louver recesses and stone accent bays.',
       study: {
         hero: 'img/project-02/render-front.png',
@@ -201,11 +201,11 @@
       img: 'img/project-03/render-front.png',
       title: 'NEOCLASSICAL ROYAL VILLA',
       cat: 'viz',
-      cats: ['viz', 'arch', 'bim', 'cad'],
+      cats: ['viz', 'arch', 'cad'],
       catLabel: '3D Visualization',
       type: 'Villa — neoclassical residence',
       location: 'Concept design',
-      tools: ['AutoCAD', 'Revit', 'SketchUp', 'V-Ray'],
+      tools: ['AutoCAD', 'SketchUp', 'V-Ray'],
       desc: 'A symmetrical neoclassical villa on a 30\' × 31\'-9" plan featuring full-height Corinthian columns, arched black-frame glazing, curved baluster balconies, deep blue glazed roof tiles and a landscaped rooftop lounge terrace.',
       study: {
         hero: 'img/project-03/render-front.png',
@@ -225,7 +225,7 @@
           ['Project Name', 'NEOCLASSICAL ROYAL VILLA'],
           ['Footprint', '30\' × 31\'-9"'],
           ['Building Type', 'Luxury Villa'],
-          ['Workflow', 'AutoCAD · Revit · SketchUp · V-Ray'],
+          ['Workflow', 'AutoCAD · SketchUp · V-Ray'],
           ['Category', '3D Visualization']
         ]
       }
@@ -235,11 +235,11 @@
       img: 'img/project-04/render-day.jpg',
       title: 'URBAN GLASS TOWER RESIDENCE',
       cat: 'arch',
-      cats: ['arch', 'cad', 'bim', 'viz'],
+      cats: ['arch', 'cad', 'viz'],
       catLabel: 'Architectural Design',
       type: 'Residential — three-storey narrow-plot building',
       location: 'Bangladesh',
-      tools: ['AutoCAD', 'Revit', 'V-Ray', 'Photoshop'],
+      tools: ['AutoCAD', 'V-Ray', 'Photoshop'],
       desc: 'A three-storey urban residence on a 26\'-0" × 59\'-0" plot facing a 30\' wide road. The facade combines a full-height glazed stair tower, laser-cut geometric jaali balcony screens, brick and slate bands, a sculptural entry pylon and a circular rooftop skylight pergola — presented in both daylight and twilight lighting.',
       study: {
         hero: 'img/project-04/render-twilight.jpg',
@@ -337,18 +337,18 @@
       id: 'project-07',
       img: 'img/project-07/render-front.jpg',
       title: 'SEVEN-STOREY TIMBER BAY APARTMENT',
-      cat: 'bim',
-      cats: ['bim', 'viz', 'arch'],
-      catLabel: 'Revit / BIM',
+      cat: 'viz',
+      cats: ['viz', 'arch'],
+      catLabel: '3D Visualization',
       type: 'Residential — seven-storey apartment block',
       location: 'Bangladesh',
-      tools: ['Revit', 'SketchUp', 'V-Ray', 'Photoshop'],
+      tools: ['SketchUp', 'V-Ray', 'Photoshop'],
       desc: 'A seven-storey residential apartment block with symmetrical recessed balconies, flanking warm timber-clad window bays, under-slab linear accent lighting and a roof terrace guardrail.',
       study: {
         hero: 'img/project-07/render-front.jpg',
         model: {
           img: 'img/project-07/model-3d.png',
-          caption: '3D architectural model — repeating floor plates, window bays and compound wall'
+          caption: 'SketchUp 3D model — repeating floor plates, window bays and compound wall'
         },
         gallery: [
           { img: 'img/project-07/render-front.jpg', label: 'Front facade — sunset final render' }
@@ -357,8 +357,8 @@
           ['Project Name', 'SEVEN-STOREY TIMBER BAY APARTMENT'],
           ['Storeys', '7 Storeys (G+6)'],
           ['Building Type', 'Multi-family Apartment'],
-          ['Workflow', 'Revit · SketchUp · V-Ray'],
-          ['Category', 'Revit / BIM']
+          ['Workflow', 'SketchUp · V-Ray · Photoshop'],
+          ['Category', '3D Visualization']
         ]
       }
     },
@@ -367,17 +367,17 @@
       img: 'img/project-08/render-front.jpg',
       title: 'MINIMALIST WHITE VILLA & CARPORT',
       cat: 'viz',
-      cats: ['viz', 'bim', 'arch'],
+      cats: ['viz', 'arch'],
       catLabel: '3D Visualization',
       type: 'Residential — modern minimalist house',
       location: 'Concept design',
-      tools: ['Revit', 'SketchUp', 'V-Ray', 'Photoshop'],
+      tools: ['SketchUp', 'V-Ray', 'Photoshop'],
       desc: 'A minimalist two-storey modern residence defined by clean white portal frames, floor-to-ceiling black-mullion glazing, frameless glass upper terrace, warm horizontal cedar entrance door and integrated covered carport.',
       study: {
         hero: 'img/project-08/render-front.jpg',
         model: {
           img: 'img/project-08/model-3d.png',
-          caption: '3D massing model — cantilevered slab, carport volume and glazing alignment'
+          caption: 'SketchUp 3D massing model — cantilevered slab, carport volume and glazing alignment'
         },
         gallery: [
           { img: 'img/project-08/render-front.jpg', label: 'Front exterior — daylight final render' }
@@ -386,7 +386,7 @@
           ['Project Name', 'MINIMALIST WHITE VILLA & CARPORT'],
           ['Building Type', 'Modern Villa'],
           ['Storeys', '2 Storeys'],
-          ['Workflow', 'Revit · SketchUp · V-Ray'],
+          ['Workflow', 'SketchUp · V-Ray · Photoshop'],
           ['Category', '3D Visualization']
         ]
       }
@@ -395,18 +395,18 @@
       id: 'project-09',
       img: 'img/project-09/render-front.jpg',
       title: 'CORNER TIMBER-CLAD RESIDENCE',
-      cat: 'bim',
-      cats: ['bim', 'arch', 'viz'],
-      catLabel: 'Revit / BIM',
+      cat: 'arch',
+      cats: ['arch', 'viz'],
+      catLabel: 'Architectural Design',
       type: 'Residential — three-storey corner building',
       location: 'Bangladesh',
-      tools: ['Revit', 'SketchUp', 'Lumion'],
+      tools: ['SketchUp', 'Lumion', 'Photoshop'],
       desc: 'A three-storey corner-plot residence combining horizontal warm-wood facade cladding, white corner framing, cantilevered sun-breakers, rooftop pergola lounge and a stone-and-timber boundary wall.',
       study: {
         hero: 'img/project-09/render-front.jpg',
         model: {
           img: 'img/project-09/model-3d.png',
-          caption: '3D model — corner street orientation, sun-breakers and site boundary'
+          caption: 'SketchUp 3D model — corner street orientation, sun-breakers and site boundary'
         },
         gallery: [
           { img: 'img/project-09/render-front.jpg', label: 'Corner perspective — final render' }
@@ -415,8 +415,8 @@
           ['Project Name', 'CORNER TIMBER-CLAD RESIDENCE'],
           ['Storeys', '3 Storeys + Roof Lounge'],
           ['Site Type', 'Corner Plot'],
-          ['Workflow', 'Revit · SketchUp · Lumion'],
-          ['Category', 'Revit / BIM']
+          ['Workflow', 'SketchUp · Lumion · Photoshop'],
+          ['Category', 'Architectural Design']
         ]
       }
     },
@@ -424,18 +424,18 @@
       id: 'project-10',
       img: 'img/project-10/render-front.jpg',
       title: 'N.P.I INSTITUTIONAL BUILDING',
-      cat: 'bim',
-      cats: ['bim', 'arch', 'cad', 'viz'],
-      catLabel: 'Revit / BIM',
+      cat: 'arch',
+      cats: ['arch', 'viz'],
+      catLabel: 'Architectural Design',
       type: 'Institutional — academic & workshop block',
       location: 'Bangladesh',
-      tools: ['AutoCAD', 'Revit', 'SketchUp', 'Lumion'],
+      tools: ['SketchUp', 'Lumion', 'Photoshop'],
       desc: 'A multi-storey institutional building for N.P.I featuring full-height vertical sun-shading louver screens over the upper teaching floors, terracotta floor-edge bands, exposed brick side wall and ground-floor workshop/garage bays.',
       study: {
         hero: 'img/project-10/render-front.jpg',
         models: [
-          { img: 'img/project-10/model-3d-front.png', caption: '3D model — front louver screen & ground workshop bays' },
-          { img: 'img/project-10/model-3d-perspective.png', caption: '3D model — corner perspective & side brick elevation' }
+          { img: 'img/project-10/model-3d-front.png', caption: 'SketchUp 3D model — front louver screen & ground workshop bays' },
+          { img: 'img/project-10/model-3d-perspective.png', caption: 'SketchUp 3D model — corner perspective & side brick elevation' }
         ],
         gallery: [
           { img: 'img/project-10/render-front.jpg', label: 'Front elevation — final render' },
@@ -445,22 +445,22 @@
           ['Project Name', 'N.P.I INSTITUTIONAL BUILDING'],
           ['Building Type', 'Institutional / Academic'],
           ['Storeys', '3 Storeys + Stair Headroom'],
-          ['Workflow', 'AutoCAD · Revit · SketchUp · Lumion'],
-          ['Category', 'Revit / BIM']
+          ['Workflow', 'SketchUp · Lumion · Photoshop'],
+          ['Category', 'Architectural Design']
         ]
       }
     },
     {
       id: 'project-11',
       img: 'img/project-11/render-front.jpg',
-      title: 'SEMI-PUCCA BRICK & STEEL RESIDENCE',
+      title: 'Beautiful HALF-BRICK TINSHED HOUSE',
       cat: 'arch',
-      cats: ['arch', 'cad', 'viz'],
+      cats: ['arch', 'viz'],
       catLabel: 'Architectural Design',
-      type: 'Residential — low-cost tin-shed house',
+      type: 'Residential — half-brick tinshed house',
       location: 'Bangladesh',
-      tools: ['AutoCAD', 'SketchUp', 'Lumion'],
-      desc: 'A practical semi-pucca residential house combining a raised concrete plinth and red brick dado walls with corrugated steel wall cladding and a pitched steel roof — designed for rural and suburban sites in Bangladesh.',
+      tools: ['SketchUp', 'Lumion'],
+      desc: 'A practical half-brick tinshed residence combining a raised concrete plinth and red brick dado walls with corrugated steel wall cladding and a pitched steel roof — designed for rural and suburban sites in Bangladesh.',
       study: {
         hero: 'img/project-11/render-front.jpg',
         models: [
@@ -472,10 +472,10 @@
           { img: 'img/project-11/render-aerial.jpg', label: 'Aerial perspective — final render' }
         ],
         facts: [
-          ['Project Name', 'SEMI-PUCCA BRICK & STEEL RESIDENCE'],
-          ['Building Type', 'Semi-Pucca Residential'],
+          ['Project Name', 'Beautiful HALF-BRICK TINSHED HOUSE'],
+          ['Building Type', 'Half-Brick Tinshed Residence'],
           ['Materials', 'Exposed Brick · Corrugated Steel'],
-          ['Workflow', 'AutoCAD · SketchUp · Lumion'],
+          ['Workflow', 'SketchUp · Lumion'],
           ['Category', 'Architectural Design']
         ]
       }
@@ -566,6 +566,12 @@
   /* ----------------------------- PROJECTS (MONOGRAPH GRID) ----------------------------- */
   var grid = document.getElementById('project-grid');
   if (!grid) return;
+  var activeFilter = 'all';
+
+  function getPlans(p) {
+    if (!p.study) return [];
+    return p.study.plans || (p.study.plan ? [p.study.plan] : []);
+  }
 
   function renderThumbMedia(src, alt) {
     if (/\.webp$/i.test(src)) {
@@ -577,30 +583,60 @@
     return '<img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy">';
   }
 
-  PROJECTS.forEach(function (p, i) {
-    var card = document.createElement('article');
-    card.className = 'project reveal';
-    card.dataset.cat = p.cats ? p.cats.join(' ') : p.cat;
-    card.dataset.index = i;
-    card.tabIndex = 0;
-    card.setAttribute('role', 'button');
-    card.setAttribute('aria-label', 'Open case study: ' + p.title);
-    card.innerHTML =
-      '<div class="thumb">' +
-        '<span class="proj-index">' + pad2(i + 1) + '</span>' +
-        '<span class="cat">' + esc(p.catLabel) + '</span>' +
-        renderThumbMedia(p.img, p.title) +
-      '</div>' +
-      '<div class="info">' +
-        '<div class="project-head">' +
-          '<h3>' + esc(p.title) + '</h3>' +
-          '<span class="project-open">Dossier →</span>' +
+  function renderProjectsGrid() {
+    grid.innerHTML = '';
+    var cadOnly = activeFilter === 'cad';
+    var visibleList = PROJECTS.map(function (p, i) { return { p: p, i: i }; }).filter(function (item) {
+      if (activeFilter === 'all') return true;
+      var list = item.p.cats || [item.p.cat];
+      return list.indexOf(activeFilter) > -1;
+    });
+
+    if (!visibleList.length) {
+      var empty = document.createElement('div');
+      empty.className = 'empty-filter';
+      empty.innerHTML =
+        '<p>Revit &amp; BIM Case Studies Coming Next</p>' +
+        '<span>Dedicated Revit Architecture, Structure &amp; MEP files will be added here shortly.</span>';
+      grid.appendChild(empty);
+      return;
+    }
+
+    visibleList.forEach(function (item) {
+      var p = item.p;
+      var i = item.i;
+      var plans = getPlans(p);
+      var thumbSrc = (cadOnly && plans.length) ? plans[0].img : p.img;
+      var catBadge = cadOnly ? 'CAD Floor Plan' : p.catLabel;
+      var actionText = cadOnly ? 'Floor Plan →' : 'Dossier →';
+      var toolsText = cadOnly ? 'AutoCAD · 2D Floor Plan' : p.tools.map(esc).join(' · ');
+
+      var card = document.createElement('article');
+      card.className = 'project reveal in';
+      card.dataset.cat = p.cats ? p.cats.join(' ') : p.cat;
+      card.dataset.index = i;
+      card.tabIndex = 0;
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-label', 'Open ' + (cadOnly ? 'floor plan: ' : 'case study: ') + p.title);
+      card.innerHTML =
+        '<div class="thumb' + (cadOnly ? ' thumb-plan' : '') + '">' +
+          '<span class="proj-index">' + pad2(i + 1) + '</span>' +
+          '<span class="cat">' + esc(catBadge) + '</span>' +
+          renderThumbMedia(thumbSrc, p.title) +
         '</div>' +
-        '<div class="meta">' + esc(p.type + ' · ' + p.location) + '</div>' +
-        '<div class="tools">' + p.tools.map(esc).join(' · ') + '</div>' +
-      '</div>';
-    grid.appendChild(card);
-  });
+        '<div class="info">' +
+          '<div class="project-head">' +
+            '<h3>' + esc(p.title) + '</h3>' +
+            '<span class="project-open">' + actionText + '</span>' +
+          '</div>' +
+          '<div class="meta">' + esc(p.type + ' · ' + p.location) + '</div>' +
+          '<div class="tools">' + toolsText + '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  renderProjectsGrid();
 
   /* ----------------------------- EXPERIENCE LEDGER ----------------------------- */
   var tl = document.getElementById('timeline');
@@ -688,11 +724,8 @@
     btn.addEventListener('click', function () {
       filters.forEach(function (b) { b.classList.remove('active'); });
       btn.classList.add('active');
-      var f = btn.dataset.filter;
-      document.querySelectorAll('.project').forEach(function (card) {
-        var show = f === 'all' || (' ' + card.dataset.cat + ' ').indexOf(' ' + f + ' ') > -1;
-        card.classList.toggle('hidden', !show);
-      });
+      activeFilter = btn.dataset.filter || 'all';
+      renderProjectsGrid();
     });
   });
 
@@ -706,14 +739,14 @@
     var p = PROJECTS[i];
     if (!p) return;
     current = i;
-    openStudy(p, i);
+    openStudy(p, i, activeFilter === 'cad');
   }
   function closeLB() {
     lb.classList.remove('open');
     document.body.style.overflow = '';
   }
   function step(dir) {
-    var vis = Array.prototype.slice.call(document.querySelectorAll('.project:not(.hidden)')).map(function (c) {
+    var vis = Array.prototype.slice.call(document.querySelectorAll('.project')).map(function (c) {
       return parseInt(c.dataset.index, 10);
     });
     if (!vis.length) return;
@@ -744,15 +777,15 @@
     if (e.key === 'ArrowRight' && !viewer.classList.contains('open')) step(1);
   });
 
-  function openStudy(p, idx) {
+  function openStudy(p, idx, cadOnly) {
     var s = p.study;
     var plans = s.plans || (s.plan ? [s.plan] : []);
-    var models = s.models || (s.model ? [s.model] : []);
+    var models = cadOnly ? [] : (s.models || (s.model ? [s.model] : []));
     var secNum = 0;
     function nextSec() { secNum += 1; return pad2(secNum); }
 
     if (lbTopTitle) {
-      lbTopTitle.textContent = pad2(idx + 1) + ' / ' + pad2(PROJECTS.length) + ' — ' + p.title;
+      lbTopTitle.textContent = pad2(idx + 1) + ' / ' + pad2(PROJECTS.length) + ' — ' + p.title + (cadOnly ? ' (Floor Plan)' : '');
     }
 
     lb.classList.add('study');
@@ -802,43 +835,53 @@
         '</section>';
     }
 
-    var compareHtml = '';
-    if (s.compare) {
-      compareHtml =
-        '<div class="cs-compare" id="cs-compare">' +
-          '<img src="' + esc(s.compare.after) + '" alt="' + esc(p.title + ' — ' + s.compare.afterLabel) + '">' +
-          '<div class="cs-compare-over" id="cs-compare-over">' +
-            '<img src="' + esc(s.compare.before) + '" alt="' + esc(p.title + ' — ' + s.compare.beforeLabel) + '">' +
-          '</div>' +
-          '<div class="cs-compare-handle" id="cs-compare-handle"></div>' +
-          '<span class="cs-compare-lbl l">' + esc(s.compare.beforeLabel) + '</span>' +
-          '<span class="cs-compare-lbl r">' + esc(s.compare.afterLabel) + '</span>' +
-          '<input class="cs-compare-range" id="cs-compare-range" type="range" min="0" max="100" value="50" aria-label="Compare renders">' +
-        '</div>';
+    var galleryHtml = '';
+    if (!cadOnly) {
+      var compareHtml = '';
+      if (s.compare) {
+        compareHtml =
+          '<div class="cs-compare" id="cs-compare">' +
+            '<img src="' + esc(s.compare.after) + '" alt="' + esc(p.title + ' — ' + s.compare.afterLabel) + '">' +
+            '<div class="cs-compare-over" id="cs-compare-over">' +
+              '<img src="' + esc(s.compare.before) + '" alt="' + esc(p.title + ' — ' + s.compare.beforeLabel) + '">' +
+            '</div>' +
+            '<div class="cs-compare-handle" id="cs-compare-handle"></div>' +
+            '<span class="cs-compare-lbl l">' + esc(s.compare.beforeLabel) + '</span>' +
+            '<span class="cs-compare-lbl r">' + esc(s.compare.afterLabel) + '</span>' +
+            '<input class="cs-compare-range" id="cs-compare-range" type="range" min="0" max="100" value="50" aria-label="Compare renders">' +
+          '</div>';
+      }
+
+      var gal = s.gallery.map(function (g) {
+        return '<figure class="rg-item" data-full="' + esc(g.img) + '" data-label="' + esc(g.label) + '" tabindex="0" role="button" aria-label="Open ' + esc(g.label) + ' full size">' +
+          '<img src="' + esc(g.img) + '" alt="' + esc(p.title + ' — ' + g.label) + '" loading="lazy">' +
+          '<figcaption>' + esc(g.label) + '</figcaption></figure>';
+      }).join('');
+
+      galleryHtml =
+        '<section class="cs-block">' +
+          '<h4><span>' + nextSec() + '</span> Final Render Gallery</h4>' +
+          compareHtml +
+          '<div class="rg">' + gal + '</div>' +
+        '</section>';
     }
 
-    var gal = s.gallery.map(function (g) {
-      return '<figure class="rg-item" data-full="' + esc(g.img) + '" data-label="' + esc(g.label) + '" tabindex="0" role="button" aria-label="Open ' + esc(g.label) + ' full size">' +
-        '<img src="' + esc(g.img) + '" alt="' + esc(p.title + ' — ' + g.label) + '" loading="lazy">' +
-        '<figcaption>' + esc(g.label) + '</figcaption></figure>';
-    }).join('');
-
-    var galleryHtml =
-      '<section class="cs-block">' +
-        '<h4><span>' + nextSec() + '</span> Final Render Gallery</h4>' +
-        compareHtml +
-        '<div class="rg">' + gal + '</div>' +
-      '</section>';
+    var heroImgHtml = cadOnly
+      ? ''
+      : '<img class="cs-hero-img" src="' + esc(s.hero) + '" alt="' + esc(p.title) + ' — front exterior final render">';
+    var toolsBadges = cadOnly
+      ? '<span>AutoCAD</span><span>2D Floor Plan</span>'
+      : p.tools.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
 
     studyEl.innerHTML =
       '<div class="cs-hero">' +
-        '<img class="cs-hero-img" src="' + esc(s.hero) + '" alt="' + esc(p.title) + ' — front exterior final render">' +
+        heroImgHtml +
         '<div class="cs-hero-txt">' +
-          '<span class="cs-kicker">' + esc(p.catLabel) + ' · Case Study</span>' +
+          '<span class="cs-kicker">' + esc(cadOnly ? 'CAD Drawings · Floor Plan Only' : p.catLabel + ' · Case Study') + '</span>' +
           '<h2>' + esc(p.title) + '</h2>' +
           '<p class="cs-loc">' + esc(p.location + ' · ' + p.type) + '</p>' +
           '<p class="cs-desc">' + esc(p.desc) + '</p>' +
-          '<div class="cs-tags">' + p.tools.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' +
+          '<div class="cs-tags">' + toolsBadges + '</div>' +
         '</div>' +
       '</div>' +
       '<div class="cs-grid">' +
@@ -850,7 +893,7 @@
         '<aside class="cs-side">' +
           '<h4>Project Data</h4>' +
           '<dl class="lb-rows">' + rows + '</dl>' +
-          '<div class="cs-note">Click any drawing, 3D model or render to inspect at full resolution.</div>' +
+          '<div class="cs-note">Click any drawing' + (cadOnly ? '' : ', 3D model or render') + ' to inspect at full resolution.</div>' +
           '<div class="cs-cta"><a href="#contact" class="cs-btn" id="cs-contact-btn">Inquire About This Project</a></div>' +
         '</aside>' +
       '</div>';
