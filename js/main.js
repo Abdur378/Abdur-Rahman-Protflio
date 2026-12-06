@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Abdur Rahman — Portfolio interactions
+   Abdur Rahman — Architectural Monograph Portfolio
    ========================================================================== */
 (function () {
   'use strict';
@@ -12,8 +12,9 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
+  function pad2(n) { return n < 10 ? '0' + n : String(n); }
 
-  /* ----------------------------- DATA ----------------------------- */
+  /* ----------------------------- DATA (14 CASE STUDIES) ----------------------------- */
   var PROJECTS = [
     {
       id: 'modern-royal-duplex',
@@ -514,39 +515,36 @@
     }
   ];
 
-  /* ----------------------------- LOADER ----------------------------- */
-  window.addEventListener('load', function () {
-    var loader = document.getElementById('loader');
-    setTimeout(function () {
-      if (loader) loader.classList.add('done');
-      document.body.style.overflow = '';
-    }, reduce ? 0 : 750);
-  });
-  document.body.style.overflow = 'hidden';
-  setTimeout(function () { document.body.style.overflow = ''; }, 1600);
+  /* ----------------------------- HERO SLIDESHOW ----------------------------- */
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.hero-slide'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.hero-dot'));
+  var captionEl = document.getElementById('hero-caption');
+  var slideIdx = 0;
+  var slideTimer = null;
 
-  /* ----------------------------- TYPING ----------------------------- */
-  var ROLES = [
-    'Civil Engineer',
-    'BIM & CAD Modeler',
-    '3D Visualization Specialist',
-    'Revit Technician'
-  ];
-  (function type() {
-    var el = document.getElementById('typed');
-    if (!el) return;
-    if (reduce) { el.textContent = ROLES[0]; return; }
-    var ri = 0, ci = 0, del = false;
-    function tick() {
-      var word = ROLES[ri];
-      el.textContent = word.slice(0, ci);
-      if (!del && ci < word.length) { ci++; setTimeout(tick, 62); }
-      else if (!del && ci === word.length) { del = true; setTimeout(tick, 1900); }
-      else if (del && ci > 0) { ci--; setTimeout(tick, 32); }
-      else { del = false; ri = (ri + 1) % ROLES.length; setTimeout(tick, 260); }
-    }
-    setTimeout(tick, 950);
-  })();
+  function setSlide(idx) {
+    if (!slides.length) return;
+    slideIdx = idx % slides.length;
+    slides.forEach(function (s, i) { s.classList.toggle('active', i === slideIdx); });
+    dots.forEach(function (d, i) {
+      var active = i === slideIdx;
+      d.classList.toggle('active', active);
+      if (active && captionEl && d.dataset.label) captionEl.textContent = d.dataset.label;
+    });
+  }
+
+  dots.forEach(function (d) {
+    d.addEventListener('click', function () {
+      setSlide(parseInt(d.dataset.slide, 10) || 0);
+      if (slideTimer) { clearInterval(slideTimer); startSlides(); }
+    });
+  });
+
+  function startSlides() {
+    if (reduce || slides.length < 2) return;
+    slideTimer = setInterval(function () { setSlide(slideIdx + 1); }, 6500);
+  }
+  startSlides();
 
   /* ----------------------------- STATS & FILTER COUNTS ----------------------------- */
   var statProjects = document.getElementById('stat-projects');
@@ -565,10 +563,9 @@
     }
   });
 
-  /* ----------------------------- PROJECTS ----------------------------- */
+  /* ----------------------------- PROJECTS (MONOGRAPH GRID) ----------------------------- */
   var grid = document.getElementById('project-grid');
   if (!grid) return;
-  var arrows = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
 
   function renderThumbMedia(src, alt) {
     if (/\.webp$/i.test(src)) {
@@ -587,55 +584,53 @@
     card.dataset.index = i;
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
-    card.setAttribute('aria-label', 'Open ' + p.title);
+    card.setAttribute('aria-label', 'Open case study: ' + p.title);
     card.innerHTML =
       '<div class="thumb">' +
+        '<span class="proj-index">' + pad2(i + 1) + '</span>' +
         '<span class="cat">' + esc(p.catLabel) + '</span>' +
-        (p.study ? '<span class="study-pill">Case Study</span>' : '') +
         renderThumbMedia(p.img, p.title) +
-        '<span class="zoom">' + arrows + '</span>' +
       '</div>' +
       '<div class="info">' +
-        '<h3>' + esc(p.title) + '</h3>' +
-        '<div class="meta">' + esc(p.type) + '</div>' +
-        '<div class="tools">' + p.tools.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' +
+        '<div class="project-head">' +
+          '<h3>' + esc(p.title) + '</h3>' +
+          '<span class="project-open">Dossier →</span>' +
+        '</div>' +
+        '<div class="meta">' + esc(p.type + ' · ' + p.location) + '</div>' +
+        '<div class="tools">' + p.tools.map(esc).join(' · ') + '</div>' +
       '</div>';
     grid.appendChild(card);
   });
 
-  /* ----------------------------- TIMELINE ----------------------------- */
+  /* ----------------------------- EXPERIENCE LEDGER ----------------------------- */
   var tl = document.getElementById('timeline');
   if (tl) {
     TIMELINE.forEach(function (t) {
       var item = document.createElement('div');
       item.className = 'tl-item reveal';
       item.innerHTML =
-        '<div class="tl-when">' + esc(t.when) + '</div>' +
-        '<h3>' + esc(t.role) + '</h3>' +
-        '<div class="org">' + esc(t.org) + '</div>' +
-        '<ul>' + t.points.map(function (pt) { return '<li>' + esc(pt) + '</li>'; }).join('') + '</ul>';
+        '<div>' +
+          '<div class="tl-when">' + esc(t.when) + '</div>' +
+          '<div class="tl-org-side">' + esc(t.org) + '</div>' +
+        '</div>' +
+        '<div>' +
+          '<h3>' + esc(t.role) + '</h3>' +
+          '<ul>' + t.points.map(function (pt) { return '<li>' + esc(pt) + '</li>'; }).join('') + '</ul>' +
+        '</div>';
       tl.appendChild(item);
     });
   }
 
-  /* ----------------------------- REVEAL ON SCROLL ----------------------------- */
+  /* ----------------------------- RESTRAINED REVEAL ON SCROLL ----------------------------- */
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
-      var target = e.target;
-      if (target.classList.contains('stagger')) {
-        Array.prototype.forEach.call(target.children, function (c, idx) {
-          c.style.transitionDelay = (idx * 80) + 'ms';
-        });
-        target.classList.add('in');
-      } else {
-        target.classList.add('in');
-      }
-      io.unobserve(target);
+      e.target.classList.add('in');
+      io.unobserve(e.target);
     });
-  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
 
-  document.querySelectorAll('.reveal, .reveal-left, .stagger').forEach(function (node) { io.observe(node); });
+  document.querySelectorAll('.reveal').forEach(function (node) { io.observe(node); });
 
   /* ----------------------------- HEADER + PROGRESS + ACTIVE NAV ----------------------------- */
   var header = document.getElementById('site-header');
@@ -650,12 +645,12 @@
     if (progressBar && docH > 0) {
       progressBar.style.width = Math.min(100, Math.max(0, (y / docH) * 100)) + '%';
     }
-    if (header) header.classList.toggle('scrolled', y > 40);
+    if (header) header.classList.toggle('scrolled', y > 48);
     if (topBtn) topBtn.classList.toggle('show', y > 600);
 
     var idx = -1;
     sections.forEach(function (s, i) {
-      if (s && s.offsetTop - 150 <= y) idx = i;
+      if (s && s.offsetTop - 160 <= y) idx = i;
     });
     links.forEach(function (a, i) { a.classList.toggle('active', i === idx); });
   }
@@ -697,45 +692,21 @@
       document.querySelectorAll('.project').forEach(function (card) {
         var show = f === 'all' || (' ' + card.dataset.cat + ' ').indexOf(' ' + f + ' ') > -1;
         card.classList.toggle('hidden', !show);
-        if (show) {
-          card.style.animation = 'none';
-          void card.offsetWidth;
-          card.style.animation = reduce ? '' : 'fadeUp .45s var(--ease-out) both';
-        }
       });
     });
   });
 
-  /* ----------------------------- LIGHTBOX ----------------------------- */
+  /* ----------------------------- CASE STUDY DOSSIER MODAL ----------------------------- */
   var lb = document.getElementById('lightbox');
-  var lbImg = document.getElementById('lb-img');
-  var lbCat = document.getElementById('lb-cat');
-  var lbTitle = document.getElementById('lb-title');
-  var lbRows = document.getElementById('lb-rows');
-  var lbDesc = document.getElementById('lb-desc');
+  var lbTopTitle = document.getElementById('lb-topbar-title');
+  var studyEl = document.getElementById('lb-study');
   var current = 0;
 
   function openLB(i) {
     var p = PROJECTS[i];
     if (!p) return;
     current = i;
-    if (p.study) { openStudy(p); return; }
-    lb.classList.remove('study');
-    lbImg.src = p.img;
-    lbImg.alt = p.title;
-    lbCat.textContent = p.catLabel;
-    lbTitle.textContent = p.title;
-    var rows = [
-      ['Type', p.type],
-      ['Location', p.location],
-      ['Software', p.tools.join(' · ')]
-    ];
-    lbRows.innerHTML = rows.map(function (r) {
-      return '<div class="lb-row"><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>';
-    }).join('');
-    lbDesc.textContent = p.desc;
-    lb.classList.add('open');
-    document.body.style.overflow = 'hidden';
+    openStudy(p, i);
   }
   function closeLB() {
     lb.classList.remove('open');
@@ -763,28 +734,25 @@
   document.getElementById('lb-close').addEventListener('click', closeLB);
   document.getElementById('lb-prev').addEventListener('click', function () { step(-1); });
   document.getElementById('lb-next').addEventListener('click', function () { step(1); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) closeLB(); });
   document.addEventListener('keydown', function (e) {
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') {
       if (viewer.classList.contains('open')) closeViewer();
       else closeLB();
     }
-    if (e.key === 'ArrowLeft' && !lb.classList.contains('study')) step(-1);
-    if (e.key === 'ArrowRight' && !lb.classList.contains('study')) step(1);
+    if (e.key === 'ArrowLeft' && !viewer.classList.contains('open')) step(-1);
+    if (e.key === 'ArrowRight' && !viewer.classList.contains('open')) step(1);
   });
 
-  /* ----------------------------- CASE STUDY ----------------------------- */
-  var studyEl = document.getElementById('lb-study');
-
-  function openStudy(p) {
+  function openStudy(p, idx) {
     var s = p.study;
     var plans = s.plans || (s.plan ? [s.plan] : []);
     var models = s.models || (s.model ? [s.model] : []);
     var secNum = 0;
-    function nextSec() {
-      secNum += 1;
-      return secNum < 10 ? '0' + secNum : String(secNum);
+    function nextSec() { secNum += 1; return pad2(secNum); }
+
+    if (lbTopTitle) {
+      lbTopTitle.textContent = pad2(idx + 1) + ' / ' + pad2(PROJECTS.length) + ' — ' + p.title;
     }
 
     lb.classList.add('study');
@@ -800,7 +768,7 @@
           plans.map(function (pl) {
             return '<figure class="cs-zoom" data-full="' + esc(pl.img) + '" data-label="' + esc(pl.caption) + '" tabindex="0" role="button" aria-label="Enlarge ' + esc(pl.caption) + '">' +
               '<img src="' + esc(pl.img) + '" alt="' + esc(p.title + ' — ' + pl.caption) + '" loading="lazy">' +
-              '<span class="cs-zoom-hint">Click to enlarge</span>' +
+              '<span class="cs-zoom-hint">Enlarge Drawing ↗</span>' +
             '</figure>' +
             '<figcaption class="cs-cap">' + esc(pl.caption) + '</figcaption>';
           }).join('') +
@@ -864,7 +832,7 @@
 
     studyEl.innerHTML =
       '<div class="cs-hero">' +
-        '<img src="' + esc(s.hero) + '" alt="' + esc(p.title) + ' — front exterior final render">' +
+        '<img class="cs-hero-img" src="' + esc(s.hero) + '" alt="' + esc(p.title) + ' — front exterior final render">' +
         '<div class="cs-hero-txt">' +
           '<span class="cs-kicker">' + esc(p.catLabel) + ' · Case Study</span>' +
           '<h2>' + esc(p.title) + '</h2>' +
@@ -880,10 +848,10 @@
           galleryHtml +
         '</div>' +
         '<aside class="cs-side">' +
-          '<h4>Project Information</h4>' +
+          '<h4>Project Data</h4>' +
           '<dl class="lb-rows">' + rows + '</dl>' +
-          '<div class="cs-note">Only the details supplied with the project are listed. Click any plan, 3D model or render to view full size.</div>' +
-          '<div class="cs-cta"><a href="#contact" class="cs-btn" id="cs-contact-btn">Discuss a similar project</a></div>' +
+          '<div class="cs-note">Click any drawing, 3D model or render to inspect at full resolution.</div>' +
+          '<div class="cs-cta"><a href="#contact" class="cs-btn" id="cs-contact-btn">Inquire About This Project</a></div>' +
         '</aside>' +
       '</div>';
 
@@ -911,18 +879,9 @@
     lb.classList.add('open');
     document.body.style.overflow = 'hidden';
     lb.scrollTop = 0;
-
-    var blocks = lb.querySelectorAll('.cs-block, .cs-side, .cs-hero-txt');
-    blocks.forEach(function (b) { b.classList.add('cs-reveal'); });
-    var csIO = new IntersectionObserver(function (ents) {
-      ents.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); csIO.unobserve(e.target); }
-      });
-    }, { root: lb, threshold: 0.06 });
-    blocks.forEach(function (b) { csIO.observe(b); });
   }
 
-  /* ----------------------------- IMAGE VIEWER ----------------------------- */
+  /* ----------------------------- FULLSCREEN IMAGE VIEWER ----------------------------- */
   var viewer = document.getElementById('viewer');
   var viewerImg = document.getElementById('viewer-img');
   var viewerCap = document.getElementById('viewer-cap');
@@ -992,7 +951,7 @@
       var body = encodeURIComponent(
         'Name: ' + v.name + '\n' +
         'Email: ' + v.email + '\n' +
-        'Topic: ' + v.topic + '\n\n' +
+        'Subject: ' + v.topic + '\n\n' +
         v.msg
       );
       cfStatus.textContent = 'Opening your email app with the message ready...';
@@ -1004,9 +963,9 @@
     waBtn.addEventListener('click', function () {
       var v = getFormValues();
       var text = v.msg
-        ? 'Hello Abdur Rahman, I am ' + (v.name || 'interested in your portfolio') +
-          (v.email ? ' (' + v.email + ')' : '') + '.\nTopic: ' + v.topic + '\n\n' + v.msg
-        : 'Hello Abdur Rahman, I saw your portfolio and would like to discuss a ' + v.topic + '.';
+        ? 'Hello Abdur Rahman, I am ' + (v.name || 'inquiring about your portfolio') +
+          (v.email ? ' (' + v.email + ')' : '') + '.\nSubject: ' + v.topic + '\n\n' + v.msg
+        : 'Hello Abdur Rahman, I reviewed your portfolio and would like to discuss a ' + v.topic + '.';
       cfStatus.textContent = 'Opening WhatsApp...';
       window.open('https://wa.me/8801986909679?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });

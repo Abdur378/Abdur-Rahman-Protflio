@@ -8,12 +8,12 @@
 <meta name="author" content="Abdur Rahman">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abdur Rahman — Civil Engineer · BIM &amp; CAD Modeler · 3D Visualization">
-<meta property="og:description" content="Architectural BIM, AutoCAD technical drawings and photorealistic 3D visualisation — a selected portfolio of built and proposed projects.">
+<meta property="og:description" content="Architectural BIM, AutoCAD technical drawings and photorealistic 3D visualisation — fourteen multi-stage architectural case studies.">
 <meta property="og:image" content="img/modern-royal-duplex/cover.jpg">
-<meta name="theme-color" content="#0b131e">
+<meta name="theme-color" content="#f6f4ef">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -21,147 +21,163 @@
 <!-- ================= SCROLL PROGRESS ================= -->
 <div id="scroll-progress" aria-hidden="true"></div>
 
-<!-- ================= LOADER ================= -->
-<div id="loader" aria-hidden="true">
-  <div class="loader-mark">
-    <div class="loader-grid-tag">SHEET A-00 · PORTFOLIO</div>
-    <div class="initials">AR</div>
-    <div class="role">Civil · BIM · Visualization</div>
-  </div>
-</div>
-
 <!-- ================= HEADER ================= -->
 <header id="site-header">
   <div class="wrap nav">
     <a href="#hero" class="logo" aria-label="Abdur Rahman — home">
-      <span class="logo-mark"><span>AR</span></span>
-      <span class="logo-text">Abdur Rahman<small>Civil · BIM · CAD</small></span>
+      <span class="logo-mark">AR</span>
+      <span class="logo-text">Abdur Rahman<small>Civil · BIM · Visualization</small></span>
     </a>
     <nav id="mainnav" aria-label="Main navigation">
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#skills">Capabilities</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainnav">
-      <span></span><span></span><span></span>
+      <span></span><span></span>
     </button>
   </div>
 </header>
 
-<!-- ================= HERO ================= -->
+<!-- ================= HERO (FULL-BLEED ARCHITECTURAL RENDER) ================= -->
 <section class="hero" id="hero">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="hero-grid"></div>
-    <div class="hero-subgrid"></div>
-    <div class="hero-glow"></div>
-    <div class="hero-glow b"></div>
-    <div class="cad-axis cad-axis-x"></div>
-    <div class="cad-axis cad-axis-y"></div>
+  <div class="hero-slides" id="hero-slides" aria-hidden="true">
+    <figure class="hero-slide active">
+      <img src="img/project-03/render-front.png" alt="">
+    </figure>
+    <figure class="hero-slide">
+      <img src="img/modern-royal-duplex/render-front-day.webp" alt="">
+    </figure>
+    <figure class="hero-slide">
+      <img src="img/modern-duplex/cover.jpg" alt="">
+    </figure>
   </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
   <div class="wrap hero-inner">
-    <div>
-      <div class="hero-eyebrow">
-        <span>Civil Engineering · BIM · 3D</span>
-        <code class="sheet-tag">DWG · RVT · SKP</code>
+    <div class="hero-main">
+      <div class="hero-kicker">
+        <span>Civil Engineering</span>
+        <span>BIM &amp; CAD Documentation</span>
+        <span>3D Visualization</span>
       </div>
       <h1 class="display">
-        <span class="line"><span>Abdur</span></span>
-        <span class="line"><span>Rahman<em>.</em></span></span>
+        Engineering precision,<br>
+        <em>architectural</em> clarity.
       </h1>
-      <div class="type-wrap" aria-hidden="true">
-        <span class="type-prefix">//</span>
-        <span id="typed"></span><span class="caret"></span>
-      </div>
       <p class="lead">
-        Civil engineering technician working at the meeting point of structural
-        understanding and visual communication — architectural BIM models, precise
-        AutoCAD documentation and photorealistic 3D imagery.
+        Abdur Rahman — Civil Engineering Technician specializing in Revit BIM modelling,
+        AutoCAD construction documentation, quantity estimation, and photorealistic
+        exterior &amp; interior visualization.
       </p>
       <div class="hero-actions">
-        <a href="#work" class="btn btn-solid">
-          View selected work
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <a href="#work" class="btn btn-primary">
+          Explore Selected Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="#contact" class="btn btn-ghost">
-          Get in touch
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+        <a href="#contact" class="btn btn-outline">
+          Direct Inquiry
         </a>
-        <a href="https://wa.me/8801986909679" target="_blank" rel="noopener" class="btn btn-wa">
-          WhatsApp
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div><b>~2 yrs</b><small>AutoCAD</small></div>
-        <div><b>~1.5 yrs</b><small>3D Visualization</small></div>
-        <div><b id="stat-projects">14</b><small>Case Studies</small></div>
-        <div><b>5+</b><small>Countries Targeted</small></div>
       </div>
     </div>
-    <div class="portrait-wrap">
-      <div class="cad-spec-bar" aria-hidden="true">
-        <span>SHEET A-01</span>
-        <span>SCALE 1:1</span>
+
+    <div class="hero-bottom">
+      <div class="hero-metrics">
+        <div><b>~2 Years</b><small>AutoCAD Practice</small></div>
+        <div><b>~1.5 Years</b><small>3D Visualization</small></div>
+        <div><b id="stat-projects">14</b><small>Full Case Studies</small></div>
+        <div><b>Europe &amp; Gulf</b><small>Open to Relocation</small></div>
       </div>
-      <div class="portrait">
-        <img src="img/abdur.jpg" alt="Abdur Rahman" width="360" height="450">
-        <div class="portrait-badge"><span class="dot"></span> Available for relocation</div>
-      </div>
-      <div class="portrait-frame" aria-hidden="true"></div>
-      <div class="cad-titleblock" aria-hidden="true">
-        <span>ENG. ABDUR RAHMAN</span>
-        <span>REVIT · AUTOCAD · V-RAY</span>
+
+      <div class="hero-pager" aria-label="Featured hero renders">
+        <span class="hero-caption" id="hero-caption">01 — Neoclassical Royal Villa</span>
+        <div class="hero-dots" role="tablist" aria-label="Switch featured render">
+          <button type="button" class="hero-dot active" data-slide="0" data-label="01 — Neoclassical Royal Villa" aria-label="Show render 1">01</button>
+          <button type="button" class="hero-dot" data-slide="1" data-label="02 — Modern Royal Duplex" aria-label="Show render 2">02</button>
+          <button type="button" class="hero-dot" data-slide="2" data-label="03 — Modern Duplex, Sylhet" aria-label="Show render 3">03</button>
+        </div>
       </div>
     </div>
   </div>
-  <div class="scroll-hint" aria-hidden="true"><span>Scroll</span><span class="bar"></span></div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section id="about">
+<!-- ================= WORK (MONOGRAPH CASE STUDIES) ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head sec-head-split reveal">
+      <div>
+        <span class="eyebrow">01 — Selected Work</span>
+        <h2>Architectural Case Studies</h2>
+      </div>
+      <p class="sec-note">
+        Fourteen documented projects progressing from dimensioned CAD floor plans and 3D SketchUp &amp; Revit massing models to final rendered visuals. Select any project to open the complete dossier.
+      </p>
+    </div>
+
+    <div class="filters reveal" role="tablist" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">All Projects <span class="f-count" data-count="all">14</span></button>
+      <button class="filter" data-filter="arch">Architectural Design <span class="f-count" data-count="arch"></span></button>
+      <button class="filter" data-filter="bim">Revit / BIM <span class="f-count" data-count="bim"></span></button>
+      <button class="filter" data-filter="cad">CAD Drawings <span class="f-count" data-count="cad"></span></button>
+      <button class="filter" data-filter="viz">3D Visualization <span class="f-count" data-count="viz"></span></button>
+    </div>
+
+    <div class="projects" id="project-grid"></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT / PROFILE ================= -->
+<section id="about" class="section-stone">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-kicker">
-        <span class="eyebrow">01 — About</span>
-        <span class="cad-ref">REF // BIO-01</span>
-      </div>
-      <h2>Engineering precision, architectural intent.</h2>
+      <span class="eyebrow">02 — Profile &amp; Practice</span>
+      <h2>Bridging construction drawings and visual presentation.</h2>
     </div>
+
     <div class="about-grid">
-      <div class="about-copy reveal">
-        <p>
-          I am a <strong>civil engineering technician</strong> based in Bangladesh with a Diploma in
-          Civil Engineering and roughly two years of daily AutoCAD work behind me. My practice sits
-          between two disciplines: the technical accuracy of construction documentation, and the
-          visual judgement needed to show a client what a building will actually feel like.
-        </p>
-        <p>
-          Day to day I produce <strong>architectural and structural drawings</strong>, build
-          <strong>Revit models</strong>, prepare quantity estimates and BOQ schedules, and render
-          exterior and interior visualisations from the same model. I have also worked on site,
-          supervising a duplex house project — which is where I learned that a drawing is only as
-          good as the person who has to build from it.
-        </p>
-        <p>
-          I am now extending that foundation into full BIM workflows — Revit Structure, Revit MEP,
-          Navisworks and Dynamo — and I am looking for a
-          <strong>BIM Modeler, Revit Technician or CAD Technician</strong> role with a practice in
-          Europe or the Gulf where I can grow inside a proper BIM environment.
-        </p>
+      <div class="profile-col reveal">
+        <figure class="profile-frame">
+          <img src="img/abdur.jpg" alt="Abdur Rahman — Civil Engineer and BIM Modeler" width="420" height="525" loading="lazy">
+          <figcaption>
+            <span>Abdur Rahman</span>
+            <span>Available for relocation · Europe &amp; Gulf</span>
+          </figcaption>
+        </figure>
       </div>
-      <div class="reveal">
+
+      <div class="about-col reveal">
+        <div class="about-copy">
+          <p>
+            I am a <strong>civil engineering technician</strong> based in Bangladesh with a four-year Diploma in
+            Civil Engineering and roughly two years of daily AutoCAD production behind me. My practice bridges
+            two essential stages of delivery: the technical rigour of construction documentation and the visual
+            clarity clients need before breaking ground.
+          </p>
+          <p>
+            Day to day I prepare <strong>architectural and structural drawings</strong>, build coordinated
+            <strong>Revit models</strong>, produce quantity take-offs and BOQ schedules, and render exterior
+            and interior scenes directly from the design model. Having supervised duplex construction on site,
+            I draft with constructability, setting-out accuracy and contractor clarity in mind.
+          </p>
+          <p>
+            I am currently advancing deeper into multi-discipline BIM workflows — Revit Structure, Revit MEP,
+            Navisworks clash review and Dynamo — and seeking a <strong>BIM Modeler, Revit Technician or CAD Technician</strong>
+            position with an international practice in Europe or the Gulf.
+          </p>
+        </div>
+
         <dl class="facts">
-          <div class="fact"><dt>Based in</dt><dd>Bangladesh</dd></div>
-          <div class="fact"><dt>Discipline</dt><dd>Civil Engineering (Diploma)</dd></div>
-          <div class="fact"><dt>Core tools</dt><dd>AutoCAD · Revit Architecture · SketchUp · V-Ray · Lumion</dd></div>
-          <div class="fact"><dt>Also producing</dt><dd>Quantity estimation · BOQ · Construction drawings</dd></div>
-          <div class="fact"><dt>Seeking</dt><dd>BIM Modeler · Revit Technician · CAD Technician · Civil Draftsman</dd></div>
-          <div class="fact"><dt>Open to</dt><dd>Europe · Luxembourg · UAE · Saudi Arabia · Qatar · Kuwait · Ireland</dd></div>
+          <div class="fact"><dt>Location</dt><dd>Bangladesh (open to international relocation)</dd></div>
+          <div class="fact"><dt>Qualification</dt><dd>Diploma in Civil Engineering (CGPA 3.63 / 4.00)</dd></div>
+          <div class="fact"><dt>Core Stack</dt><dd>AutoCAD · Revit Architecture · SketchUp · V-Ray · Lumion</dd></div>
+          <div class="fact"><dt>Deliverables</dt><dd>Working drawings · 3D BIM models · Renders · Quantity estimation &amp; BOQ</dd></div>
+          <div class="fact"><dt>Target Roles</dt><dd>BIM Modeler · Revit Technician · CAD Technician · Civil Draftsman</dd></div>
+          <div class="fact"><dt>Target Regions</dt><dd>Europe · Luxembourg · Ireland · UAE · Saudi Arabia · Qatar · Kuwait</dd></div>
           <div class="fact"><dt>Languages</dt><dd>Bengali (native) · English (upper-intermediate) · Hindi / Urdu · Arabic (basic)</dd></div>
         </dl>
       </div>
@@ -169,122 +185,97 @@
   </div>
 </section>
 
-<!-- ================= SKILLS ================= -->
-<section id="skills" class="section-dark">
+<!-- ================= SKILLS & CAPABILITIES ================= -->
+<section id="skills">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-kicker">
-        <span class="eyebrow">02 — Technical Skills</span>
-        <span class="cad-ref">REF // BIM-CAD-02</span>
+    <div class="sec-head sec-head-split reveal">
+      <div>
+        <span class="eyebrow">03 — Capabilities &amp; Workflow</span>
+        <h2>Technical Practice</h2>
       </div>
-      <h2>What I actually work with.</h2>
-      <p>Listed as they are used in practice — from 2D CAD drafting and Revit BIM coordination to photorealistic presentation and BOQ estimation.</p>
+      <p class="sec-note">
+        Listed strictly as applied in studio and site practice — structured across a four-stage BIM, drafting and visualization delivery pipeline.
+      </p>
     </div>
 
-    <!-- 4-step Architectural Pipeline -->
-    <div class="pipeline stagger" aria-label="Project workflow">
+    <div class="pipeline reveal" aria-label="Delivery workflow">
       <div class="pipe-step">
-        <span class="pipe-num">STAGE 01</span>
-        <h4>2D CAD Drafting</h4>
-        <p>Floor plans, column layouts, elevations &amp; working drawings in AutoCAD.</p>
+        <span class="pipe-num">01</span>
+        <h3>2D CAD Drafting</h3>
+        <p>Dimensioned floor plans, column layouts, elevations, sections and shop drawing review in AutoCAD.</p>
       </div>
       <div class="pipe-step">
-        <span class="pipe-num">STAGE 02</span>
-        <h4>BIM Modelling</h4>
-        <p>3D parametric models, schedules &amp; sheets in Revit Architecture &amp; Structure.</p>
+        <span class="pipe-num">02</span>
+        <h3>BIM Modelling</h3>
+        <p>Coordinated Revit Architecture &amp; Structure models, schedules, sheets and Navisworks clash checks.</p>
       </div>
       <div class="pipe-step">
-        <span class="pipe-num">STAGE 03</span>
-        <h4>3D Visualization</h4>
-        <p>Day/night lighting, materials &amp; landscapes in SketchUp, V-Ray &amp; Lumion.</p>
+        <span class="pipe-num">03</span>
+        <h3>3D Visualization</h3>
+        <p>Daylight and night architectural rendering, materials and site context in SketchUp, V-Ray &amp; Lumion.</p>
       </div>
       <div class="pipe-step">
-        <span class="pipe-num">STAGE 04</span>
-        <h4>BOQ &amp; Site Execution</h4>
-        <p>Quantity take-offs, tender schedules &amp; on-site drawing supervision.</p>
+        <span class="pipe-num">04</span>
+        <h3>BOQ &amp; Site Execution</h3>
+        <p>Quantity take-offs, tender schedules in Excel, setting-out verification and site supervision.</p>
       </div>
     </div>
 
-    <div class="skill-cats stagger">
-      <div class="skill-card">
-        <h3>Modelling &amp; BIM</h3>
+    <div class="cap-matrix reveal">
+      <div class="cap-col">
+        <h4>Modelling &amp; BIM</h4>
         <ul>
-          <li>Revit Architecture — completed training, production use</li>
-          <li>Revit Structure — BIM modelling, ongoing development</li>
-          <li>Revit MEP — ongoing development</li>
-          <li>Navisworks — coordination and clash review</li>
-          <li>Dynamo — parametric scripting, learning</li>
+          <li>Revit Architecture — production modeling &amp; sheet setup</li>
+          <li>Revit Structure — structural BIM &amp; rebar detailing</li>
+          <li>Revit MEP — ongoing workflow development</li>
+          <li>Navisworks — model coordination &amp; clash review</li>
+          <li>Dynamo — parametric scripting foundations</li>
         </ul>
       </div>
-      <div class="skill-card">
-        <h3>Drafting &amp; Documentation</h3>
+      <div class="cap-col">
+        <h4>Drafting &amp; Documentation</h4>
         <ul>
-          <li>AutoCAD 2D drafting and detailing</li>
-          <li>Architectural construction drawings</li>
-          <li>Structural drawings and reinforcement detailing</li>
-          <li>Working drawings and shop drawing review</li>
-          <li>Drawing standards, layers, plotting and sheet setup</li>
+          <li>AutoCAD 2D architectural &amp; structural drafting</li>
+          <li>Construction documentation &amp; working drawings</li>
+          <li>Reinforcement &amp; staircase detailing</li>
+          <li>Shop drawing review &amp; site reconciliation</li>
+          <li>Layer standards, plotting &amp; sheet coordination</li>
         </ul>
       </div>
-      <div class="skill-card">
-        <h3>Visualization &amp; Estimation</h3>
+      <div class="cap-col">
+        <h4>Visualization &amp; Estimation</h4>
         <ul>
-          <li>3D visualisation — exterior and interior</li>
-          <li>SketchUp modelling, V-Ray and Lumion rendering</li>
-          <li>Post-production in Photoshop</li>
-          <li>Quantity take-off and estimation</li>
-          <li>BOQ preparation</li>
+          <li>Exterior &amp; interior photorealistic 3D rendering</li>
+          <li>SketchUp massing, V-Ray &amp; Lumion lighting</li>
+          <li>Architectural post-production in Photoshop</li>
+          <li>Quantity take-offs &amp; material estimation</li>
+          <li>Tender &amp; procurement BOQ preparation</li>
         </ul>
       </div>
     </div>
 
-    <div class="software stagger">
-      <div class="sw"><b>AutoCAD</b><small>Primary</small></div>
-      <div class="sw"><b>Revit Architecture</b><small>Primary</small></div>
-      <div class="sw"><b>Revit Structure</b><small>Developing</small></div>
-      <div class="sw"><b>SketchUp</b><small>Modelling</small></div>
-      <div class="sw"><b>V-Ray</b><small>Rendering</small></div>
-      <div class="sw"><b>Lumion</b><small>Rendering</small></div>
-      <div class="sw"><b>Photoshop</b><small>Post-production</small></div>
-      <div class="sw"><b>Navisworks</b><small>Learning</small></div>
-      <div class="sw"><b>MS Excel</b><small>BOQ / Quantities</small></div>
+    <div class="software-strip reveal" aria-label="Software stack">
+      <div class="sw"><b>AutoCAD</b><span>Primary</span></div>
+      <div class="sw"><b>Revit Architecture</b><span>Primary</span></div>
+      <div class="sw"><b>Revit Structure</b><span>Developing</span></div>
+      <div class="sw"><b>SketchUp</b><span>Modelling</span></div>
+      <div class="sw"><b>V-Ray</b><span>Rendering</span></div>
+      <div class="sw"><b>Lumion</b><span>Rendering</span></div>
+      <div class="sw"><b>Photoshop</b><span>Post-Production</span></div>
+      <div class="sw"><b>Navisworks</b><span>Coordination</span></div>
+      <div class="sw"><b>MS Excel</b><span>BOQ / Quantities</span></div>
     </div>
-  </div>
-</section>
-
-<!-- ================= WORK ================= -->
-<section id="work">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="sec-kicker">
-        <span class="eyebrow">03 — Selected Work</span>
-        <span class="cad-ref">REF // PRJ-14</span>
-      </div>
-      <h2>Projects, models and drawings.</h2>
-      <p>Fourteen multi-stage architectural case studies across residential duplexes, villas, apartment blocks and institutional design. Click any project to inspect its complete workflow — floor plans, 3D SketchUp models and final renders.</p>
-    </div>
-    <div class="filters reveal" role="tablist" aria-label="Filter projects">
-      <button class="filter active" data-filter="all">All work <span class="f-count" data-count="all">14</span></button>
-      <button class="filter" data-filter="arch">Architectural Design <span class="f-count" data-count="arch"></span></button>
-      <button class="filter" data-filter="bim">Revit / BIM <span class="f-count" data-count="bim"></span></button>
-      <button class="filter" data-filter="cad">CAD Drawings <span class="f-count" data-count="cad"></span></button>
-      <button class="filter" data-filter="viz">3D Visualization <span class="f-count" data-count="viz"></span></button>
-    </div>
-    <div class="projects" id="project-grid"></div>
   </div>
 </section>
 
 <!-- ================= EXPERIENCE ================= -->
-<section id="experience" class="section-alt">
+<section id="experience" class="section-stone">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-kicker">
-        <span class="eyebrow">04 — Experience</span>
-        <span class="cad-ref">REF // EXP-04</span>
-      </div>
-      <h2>Professional background.</h2>
+      <span class="eyebrow">04 — Experience</span>
+      <h2>Professional Background</h2>
     </div>
-    <div class="timeline" id="timeline"></div>
+    <div class="ledger" id="timeline"></div>
   </div>
 </section>
 
@@ -292,50 +283,42 @@
 <section id="education">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="sec-kicker">
-        <span class="eyebrow">05 — Education &amp; Training</span>
-        <span class="cad-ref">REF // EDU-05</span>
-      </div>
-      <h2>Qualifications.</h2>
+      <span class="eyebrow">05 — Education &amp; Training</span>
+      <h2>Academic &amp; Technical Qualifications</h2>
     </div>
-    <div class="edu-grid stagger">
+    <div class="edu-grid reveal">
       <div class="edu">
-        <span class="tag">Diploma</span>
+        <div class="edu-top"><span class="tag">Diploma</span><span class="score">CGPA 3.63 / 4.00</span></div>
         <h3>Diploma in Civil Engineering</h3>
         <p>Pabna Polytechnic Institute — four-year engineering diploma covering structural analysis, construction materials, surveying, estimating and construction management.</p>
-        <span class="score">CGPA 3.63 / 4.00</span>
       </div>
       <div class="edu">
-        <span class="tag">Secondary</span>
+        <div class="edu-top"><span class="tag">Secondary · 2022</span><span class="score">GPA 5.00 / 5.00</span></div>
         <h3>SSC — Science</h3>
-        <p>Madhabdi S.P. Institution, 2022 — science group with mathematics and physics foundation.</p>
-        <span class="score">GPA 5.00 / 5.00</span>
+        <p>Madhabdi S.P. Institution — science group with mathematics and physics foundation.</p>
       </div>
       <div class="edu">
-        <span class="tag">Training</span>
+        <div class="edu-top"><span class="tag">Professional Training</span></div>
         <h3>Architectural Revit</h3>
-        <p>Completed professional training in Autodesk Revit Architecture — model setup, families, sheets, schedules and documentation output.</p>
+        <p>Completed professional training in Autodesk Revit Architecture — project setup, custom families, sheets, schedules and documentation output.</p>
       </div>
       <div class="edu">
-        <span class="tag">In progress</span>
+        <div class="edu-top"><span class="tag">Continuing Study</span></div>
         <h3>BIM Workflow — Structure, MEP &amp; Navisworks</h3>
-        <p>Extending the Revit foundation into structural and MEP modelling, coordination and clash detection, with Dynamo scripting as the next step.</p>
+        <p>Extending the Revit foundation into structural and MEP modelling, multi-discipline coordination and clash detection, with Dynamo scripting next.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ================= CONTACT ================= -->
-<section id="contact" class="section-dark">
+<section id="contact" class="section-ink">
   <div class="wrap contact-grid">
-    <div class="reveal-left">
-      <div class="sec-kicker">
-        <span class="eyebrow">06 — Contact</span>
-        <span class="cad-ref">REF // CON-06</span>
-      </div>
-      <h2 class="contact-title">Open to BIM &amp; CAD roles in Europe and the Gulf.</h2>
+    <div class="reveal">
+      <span class="eyebrow">06 — Contact</span>
+      <h2 class="contact-title">Available for BIM, Revit &amp; CAD roles in Europe and the Gulf.</h2>
       <p class="lead">
-        If you are hiring a BIM Modeler, Revit Technician, CAD Technician or Civil Draftsman — or need architectural drawings and 3D visualisation — send a direct message below.
+        Whether you are recruiting for a BIM Modeler, Revit Technician or CAD Draftsman — or commissioning architectural drawings and 3D visualization — feel free to reach out directly.
       </p>
 
       <div class="contact-links">
@@ -346,63 +329,59 @@
           </a>
           <div class="clink-actions">
             <button type="button" class="copy-btn" id="copy-email" data-copy="hasanmahdi4002@gmail.com" aria-label="Copy email address">Copy</button>
-            <a class="arr" href="mailto:hasanmahdi4002@gmail.com" aria-label="Open email client">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+            <a class="arr" href="mailto:hasanmahdi4002@gmail.com" aria-label="Open email client">↗</a>
           </div>
         </div>
         <a class="clink" href="https://wa.me/8801986909679" target="_blank" rel="noopener">
           <span><span class="lbl">WhatsApp / Phone</span><span class="val">+880 1986-909679</span></span>
-          <span class="arr arr-wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="arr">↗</span>
         </a>
         <a class="clink" href="https://www.linkedin.com/in/abdur-rahman-ce" target="_blank" rel="noopener">
           <span><span class="lbl">LinkedIn</span><span class="val">linkedin.com/in/abdur-rahman-ce</span></span>
-          <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="arr">↗</span>
         </a>
         <a class="clink" href="https://www.behance.net/abdurrahmanCE" target="_blank" rel="noopener">
           <span><span class="lbl">Behance</span><span class="val">behance.net/abdurrahmanCE</span></span>
-          <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          <span class="arr">↗</span>
         </a>
       </div>
     </div>
 
-    <!-- Direct Contact Form -->
     <div class="contact-card reveal">
       <div class="cc-head">
-        <span>DIRECT ENQUIRY</span>
-        <code>RESPONSE &lt; 24H</code>
+        <span>Project or Role Inquiry</span>
+        <code>Direct Dispatch</code>
       </div>
       <form id="contact-form" class="cform" novalidate>
         <div class="cform-row">
-          <label for="cf-name">Your Name</label>
-          <input id="cf-name" name="name" type="text" placeholder="e.g. Tariq / HR Manager" required>
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" placeholder="Your full name" required>
         </div>
         <div class="cform-row">
-          <label for="cf-email">Your Email</label>
-          <input id="cf-email" name="email" type="email" placeholder="name@company.com" required>
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" placeholder="name@practice.com" required>
         </div>
         <div class="cform-row">
-          <label for="cf-topic">Enquiry Type</label>
+          <label for="cf-topic">Subject</label>
           <select id="cf-topic" name="topic">
             <option value="BIM / Revit Technician Role">BIM / Revit Technician Role</option>
             <option value="CAD Draftsman / Civil Role">CAD Draftsman / Civil Role</option>
             <option value="Architectural Design &amp; 3D Render">Architectural Design &amp; 3D Render</option>
             <option value="BOQ / Quantity Estimation">BOQ / Quantity Estimation</option>
-            <option value="General Enquiry">General Enquiry</option>
+            <option value="General Inquiry">General Inquiry</option>
           </select>
         </div>
         <div class="cform-row">
           <label for="cf-msg">Message</label>
-          <textarea id="cf-msg" name="message" rows="4" placeholder="Tell me about the role, project location or timeline..." required></textarea>
+          <textarea id="cf-msg" name="message" rows="4" placeholder="Role details, project scope, location or timeline..." required></textarea>
         </div>
         <div class="cform-actions">
-          <button type="submit" class="btn btn-solid cform-submit">
+          <button type="submit" class="btn btn-primary cform-submit">
             Send via Email
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </button>
           <button type="button" id="cf-wa-btn" class="btn btn-wa">
-            Send on WhatsApp
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Send via WhatsApp
           </button>
         </div>
         <p class="cform-status" id="cf-status" role="status" aria-live="polite"></p>
@@ -414,26 +393,23 @@
 <!-- ================= FOOTER ================= -->
 <footer>
   <div class="wrap foot">
-    <span>© <span id="yr"></span> Abdur Rahman — Civil Engineer · BIM &amp; CAD Modeler · 3D Visualization</span>
-    <span><a href="#hero">Back to top</a></span>
+    <span>© <span id="yr"></span> Abdur Rahman — Civil Engineering · BIM &amp; CAD · 3D Visualization</span>
+    <span><a href="#hero">Back to top ↑</a></span>
   </div>
 </footer>
 
-<button id="top" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-</button>
+<button id="top" aria-label="Back to top">↑</button>
 
-<!-- ================= LIGHTBOX ================= -->
+<!-- ================= CASE STUDY DOSSIER MODAL ================= -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project details">
-  <button class="lb-close" id="lb-close" aria-label="Close">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-  </button>
-  <button class="lb-nav prev" id="lb-prev" aria-label="Previous project">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg>
-  </button>
-  <button class="lb-nav next" id="lb-next" aria-label="Next project">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg>
-  </button>
+  <div class="lb-topbar" id="lb-topbar">
+    <span class="lb-topbar-title" id="lb-topbar-title">Case Study</span>
+    <div class="lb-topbar-actions">
+      <button class="lb-topbtn" id="lb-prev" aria-label="Previous project">← Prev</button>
+      <button class="lb-topbtn" id="lb-next" aria-label="Next project">Next →</button>
+      <button class="lb-close" id="lb-close" aria-label="Close">Close ×</button>
+    </div>
+  </div>
   <div class="lb-shell">
     <div class="lb-study" id="lb-study"></div>
     <div class="lb-inner" id="lb-inner">
@@ -450,9 +426,7 @@
 
 <!-- ================= IMAGE VIEWER ================= -->
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Image viewer">
-  <button class="lb-close" id="viewer-close" aria-label="Close image">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-  </button>
+  <button class="viewer-close" id="viewer-close" aria-label="Close image">Close ×</button>
   <img id="viewer-img" alt="">
   <div class="viewer-cap" id="viewer-cap"></div>
 </div>
