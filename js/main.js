@@ -14,7 +14,7 @@
   }
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
 
-  /* ----------------------------- DATA (14 CASE STUDIES) ----------------------------- */
+  /* ----------------------------- DATA (15 CASE STUDIES) ----------------------------- */
   var PROJECTS = [
     {
       id: 'modern-royal-duplex',
@@ -477,6 +477,39 @@
           ['Materials', 'Exposed Brick · Corrugated Steel'],
           ['Workflow', 'SketchUp · Lumion'],
           ['Category', 'Architectural Design']
+        ]
+      }
+    },
+    {
+      id: 'modern-house-interior',
+      img: 'img/modern-house-interior/drawing-room-visualization.svg',
+      title: 'MODERN HOUSE INTERIOR',
+      cat: 'viz',
+      cats: ['arch', 'cad', 'viz'],
+      catLabel: '3D Visualization',
+      type: 'Residential interior — 25 ft x 30 ft single-storey house',
+      location: 'Bangladesh',
+      tools: ['AutoCAD', 'SketchUp'],
+      desc: 'Interior design and visualization for a compact 25 ft x 30 ft modern single-storey house, modelled in SketchUp from my own AutoCAD floor plan. The drawing room and two bedrooms use warm beige, sage green and wood tones with fluted wall panels, cove lighting and herringbone flooring. Each room is shown before and after: the SketchUp model first, then the finished interior visualization.',
+      study: {
+        hero: 'img/modern-house-interior/drawing-room-visualization.svg',
+        models: [
+          { img: 'img/modern-house-interior/drawing-room-sketchup.svg', caption: 'Drawing room — SketchUp model, before visualization' },
+          { img: 'img/modern-house-interior/bedroom-1-sketchup.svg', caption: 'Bedroom 1 — SketchUp model, before visualization' },
+          { img: 'img/modern-house-interior/bedroom-2-sketchup.svg', caption: 'Bedroom 2 — SketchUp model, before visualization' }
+        ],
+        gallery: [
+          { img: 'img/modern-house-interior/drawing-room-visualization.svg', label: 'Drawing room — interior visualization, after' },
+          { img: 'img/modern-house-interior/bedroom-1-visualization.svg', label: 'Bedroom 1 — interior visualization, after' },
+          { img: 'img/modern-house-interior/bedroom-2-visualization.svg', label: 'Bedroom 2 — interior visualization, after' }
+        ],
+        facts: [
+          ['Project Name', 'MODERN HOUSE INTERIOR'],
+          ['Building Type', 'Residential — single-storey house'],
+          ['Footprint', '25 ft x 30 ft'],
+          ['Rooms', 'Drawing room and two bedrooms'],
+          ['Workflow', 'AutoCAD floor plan - SketchUp 3D modelling - interior visualization'],
+          ['Category', '3D Visualization']
         ]
       }
     }
