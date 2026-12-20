@@ -534,9 +534,9 @@
       id: 'modern-house-interior',
       img: 'img/modern-house-interior/drawing-room-visualization.svg',
       title: 'MODERN HOUSE INTERIOR',
-      cat: 'viz',
-      cats: ['arch', 'cad', 'viz'],
-      catLabel: '3D Visualization',
+      cat: 'interior',
+      cats: ['interior', 'arch', 'cad', 'viz'],
+      catLabel: 'Interior Design',
       type: 'Residential interior — 25 ft x 30 ft single-storey house',
       location: 'Bangladesh',
       tools: ['AutoCAD', 'SketchUp'],
@@ -559,7 +559,7 @@
           ['Footprint', '25 ft x 30 ft'],
           ['Rooms', 'Drawing room and two bedrooms'],
           ['Workflow', 'AutoCAD floor plan - SketchUp 3D modelling - interior visualization'],
-          ['Category', '3D Visualization']
+          ['Category', 'Interior Design']
         ]
       }
     }
