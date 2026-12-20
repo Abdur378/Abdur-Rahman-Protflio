@@ -49,7 +49,7 @@
           { img: 'img/sage-house-interior/corridor.svg', label: 'Corridor — rendered visual' },
           { img: 'img/sage-house-interior/corridor-sketchup.svg', label: 'Corridor — raw SketchUp model' },
           { img: 'img/sage-house-interior/master-bedroom.svg', label: 'Master bedroom — rendered visual' },
-          { img: 'img/sage-house-interior/master-bedroom-sketchup-v2.svg', label: 'Master bedroom — raw SketchUp model' },
+          { img: 'img/sage-house-interior/master-bedroom-sketchup.svg', label: 'Master bedroom — raw SketchUp model' },
           { img: 'img/sage-house-interior/kitchen.svg', label: 'Kitchen — rendered visual' },
           { img: 'img/sage-house-interior/kitchen-sketchup.svg', label: 'Kitchen — raw SketchUp model' },
           { img: 'img/sage-house-interior/bedroom.svg', label: 'Bedroom — rendered visual' },
