@@ -14,8 +14,58 @@
   }
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
 
-  /* ----------------------------- DATA (15 CASE STUDIES) ----------------------------- */
+  /* ----------------------------- DATA (16 CASE STUDIES) ----------------------------- */
   var PROJECTS = [
+    {
+      id: 'sage-house-interior',
+      img: 'img/sage-house-interior/drawing.svg',
+      title: 'SAGE HOUSE INTERIOR',
+      cat: 'interior',
+      cats: ['interior', 'viz'],
+      catLabel: 'Interior Design',
+      type: 'Single-storey residence — full interior',
+      location: 'Bangladesh',
+      tools: ['SketchUp', 'V-Ray'],
+      desc: 'A complete single-storey home interior modelled in SketchUp: veranda, drawing, dining, corridor, three bedrooms, kitchen, bath and store. The palette pairs warm white walls with sage green, natural wood and brass accents, presented with the raw SketchUp model views beside the final rendered visuals.',
+      study: {
+        hero: 'img/sage-house-interior/drawing.svg',
+        compare: {
+          before: 'img/sage-house-interior/drawing-sketchup.svg',
+          after: 'img/sage-house-interior/drawing.svg',
+          beforeLabel: 'SketchUp Model',
+          afterLabel: 'Rendered Visual'
+        },
+        model: {
+          img: 'img/sage-house-interior/veranda-sketchup.svg',
+          caption: 'Raw SketchUp model view — veranda and entrance before rendering'
+        },
+        gallery: [
+          { img: 'img/sage-house-interior/veranda.svg', label: 'Veranda — rendered visual' },
+          { img: 'img/sage-house-interior/veranda-sketchup.svg', label: 'Veranda — raw SketchUp model' },
+          { img: 'img/sage-house-interior/drawing.svg', label: 'Drawing room — rendered visual' },
+          { img: 'img/sage-house-interior/drawing-sketchup.svg', label: 'Drawing room — raw SketchUp model' },
+          { img: 'img/sage-house-interior/dining.svg', label: 'Dining — rendered visual' },
+          { img: 'img/sage-house-interior/dining-sketchup.svg', label: 'Dining — raw SketchUp model' },
+          { img: 'img/sage-house-interior/corridor.svg', label: 'Corridor — rendered visual' },
+          { img: 'img/sage-house-interior/corridor-sketchup.svg', label: 'Corridor — raw SketchUp model' },
+          { img: 'img/sage-house-interior/master-bedroom.svg', label: 'Master bedroom — rendered visual' },
+          { img: 'img/sage-house-interior/master-bedroom-sketchup.svg', label: 'Master bedroom — raw SketchUp model' },
+          { img: 'img/sage-house-interior/kitchen.svg', label: 'Kitchen — rendered visual' },
+          { img: 'img/sage-house-interior/kitchen-sketchup.svg', label: 'Kitchen — raw SketchUp model' },
+          { img: 'img/sage-house-interior/bedroom.svg', label: 'Bedroom — rendered visual' },
+          { img: 'img/sage-house-interior/bedroom-sketchup.svg', label: 'Bedroom — raw SketchUp model' },
+          { img: 'img/sage-house-interior/corridor-exit.svg', label: 'Corridor to veranda — rendered visual' },
+          { img: 'img/sage-house-interior/corridor-exit-sketchup.svg', label: 'Corridor to veranda — raw SketchUp model' }
+        ],
+        facts: [
+          ['Project Name', 'SAGE HOUSE INTERIOR'],
+          ['Building Type', 'Single-storey residence'],
+          ['Scope', 'Full interior — 10 rooms'],
+          ['Footprint', '10.5 m × 15 m'],
+          ['Category', 'Interior Design']
+        ]
+      }
+    },
     {
       id: 'modern-royal-duplex',
       img: 'img/modern-royal-duplex/cover.webp',
